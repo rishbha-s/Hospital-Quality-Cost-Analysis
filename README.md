@@ -74,3 +74,9 @@ Overall hospital ratings were associated with better-quality classifications for
 - Observational data cannot establish causation
 - Relative cost is not a direct measure of cost-effectiveness
 - No adjustment for multiple statistical comparisons
+
+## Author(s)
+
+Rishbha Singh  
+M.S. in Data Analytics for Science  
+Carnegie Mellon University
